@@ -7,7 +7,7 @@ I looked at online to learn how to make Neon lines in my design and saw this art
     <header>
         <div>
             <div class="neonLights purple"></div>
-            <h1 aria-label="Who am i?">Who am i?</h1>
+            <h1>Who am i?</h1>
             <div class="neonLights purple"></div>
         </div>
     </header>
