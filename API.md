@@ -131,7 +131,7 @@ const addToHtml = (apiData) => {
 }
 ```
 
-Many days later i found a faster way to rewrite this last bit of code.
+Many days later i found a faster and shorter way to write this last bit of code.
 
 ```javascript
 const addToHtml = (apiData) => {
