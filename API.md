@@ -130,3 +130,23 @@ const addToHtml = (apiData) => {
     });
 }
 ```
+
+Many days later i found a faster way to rewrite this last bit of code.
+
+```javascript
+const addToHtml = (apiData) => {
+    const musicList = document.querySelector('#music ul');
+    apiData.forEach(item => {
+        musicList.innerHTML += `
+        <li>
+            <div>
+                <img src="${item.imageAlbum}" alt="cover ${item.nameArtist} ${item.nameSong}" />
+                <div>
+                    <a href="${item.link}" target="_blank">Play song</a>
+                </div>
+            </div>
+            <h3>${item.nameArtist} ${item.nameSong}</h3>
+        </li>`
+    });
+}
+```
