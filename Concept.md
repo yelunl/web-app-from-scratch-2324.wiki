@@ -5,7 +5,7 @@ For this project i have to make a website about myself. I have decided to make p
 * socials
 * strengths and weaknesses 
 
-First thing i did is look for inspiration online. i looked ad websites like Dribble to get some inspiration. I saw a website that was designed in a neon style, i thought that would look pretty nice to try something like that myself. So i wanted a neon themed website. 
+First thing I did is look for inspiration online. I looked at websites like Dribble to get some inspiration. I saw a website that was designed in a neon style, I thought that would look pretty nice to try something like that myself. So I wanted a neon themed website. 
 
 These are the first quick sketches I made: 
 
