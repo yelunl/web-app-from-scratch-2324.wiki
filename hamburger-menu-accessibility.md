@@ -1,4 +1,4 @@
-when navigating over the hamburger menu with a screenreader, the screenreader read everything even when the navigation is hidden. I googlegled how to make a more acceccible hamburger menu. I found this links how to do that. I used aria-hidden en aria-controls. This is what it looks like.
+when navigating over the hamburger menu with a screenreader, the screenreader read everything even when the navigation is hidden. I googlegled how to make a more acceccible hamburger menu. I found [this links](https://uxdesign.cc/create-an-accessible-hamburger-menu-869b0301cfd7) how to do that. I used aria-hidden en aria-controls. This is what it looks like.
 
 ```html 
         <div id="navigation">
