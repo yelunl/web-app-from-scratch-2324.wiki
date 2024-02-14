@@ -5,7 +5,7 @@
 * [HTML & CSS](https://github.com/yelunl/web-app-from-scratch-2324/wiki/HTML-en-CSS)
 * [Hamburger menu](https://github.com/yelunl/web-app-from-scratch-2324/wiki/Hamburger-menu)
 * [Skills animatie](https://github.com/yelunl/web-app-from-scratch-2324/wiki/Intersection-observer-animatie)
-* [API](https://github.com/yelunl/web-app-from-scratch-2324/wiki/API)
+* [Spotify API](https://github.com/yelunl/web-app-from-scratch-2324/wiki/API)
 
 ## Accessibility
 * [Accessibility test](https://github.com/yelunl/web-app-from-scratch-2324/wiki/Accessibility)
